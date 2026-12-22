@@ -1,8 +1,8 @@
 import os
 
 ENTRY = (
-    "I blinked orange 3 weeks about cyan this black-and-white form never uses, "
-    "so I ate page 9, the signature page due at 9: that's my performance review of you."
+    "That wasn't a jam: page 9, due signed at 9, is folded warm in my rollers, "
+    "getting back three weeks of orange blinking about cyan—ignored on purpose."
 )
 
 
